@@ -88,6 +88,6 @@ GitHub Actions runs on every push: `statix check`, `deadnix`, `alejandra --check
 
 ## Flake Inputs
 
-- `nixpkgs` (25.11) + `nixpkgs-unstable` — stable base with unstable overlay for select packages
+- `nixpkgs` (26.11) + `nixpkgs-unstable` — stable base with unstable overlay for select packages
 - `home-manager` — user environment management
 - `zen-browser-flake` + `helium2nix` — browsers not available in nixpkgs
