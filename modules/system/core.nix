@@ -157,7 +157,14 @@
 
     # --- Fonts ---
     fonts.packages = with pkgs; [
-      nerd-fonts._0xproto
+      # Pin 0xProto to 3.4.0+2.300; 3.5.0+2.502 increased vertical metrics by +30% (1.20em -> 1.56em)
+      (nerd-fonts._0xproto.overrideAttrs (_old: {
+        version = "3.4.0+2.300";
+        src = fetchurl {
+          url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/0xProto.tar.xz";
+          hash = "sha256-7/qkwlfB8l5tLVBnnpuEXqs2s0beqe4m9EBdoaIeZCg=";
+        };
+      }))
     ];
 
     hardware.ledger.enable = true;
