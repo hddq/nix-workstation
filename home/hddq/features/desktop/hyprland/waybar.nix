@@ -111,6 +111,7 @@
           "bluetooth" = {
             format = "BT: {status}";
             format-connected = "BT: {device_alias} ({device_battery_percentage}%)";
+            on-click = "bluehop grab wh-1000xm4";
             tooltip = false;
           };
         };
