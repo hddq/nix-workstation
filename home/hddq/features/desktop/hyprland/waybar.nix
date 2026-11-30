@@ -103,6 +103,8 @@
           "wireplumber" = {
             format = "Vol: {volume}%";
             format-muted = "Vol: Muted";
+            on-scroll-up = "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 2%+";
+            on-scroll-down = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%-";
             tooltip = false;
           };
 
